@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="326" viewBox="0 0 1200 326" role="img" aria-label="Luna by moxxys_">
+<defs><linearGradient id="pearl" x2=".85" y2="1"><stop stop-color="#fff1e8"/><stop offset=".5" stop-color="#edb4cb"/><stop offset="1" stop-color="#ad99ea"/></linearGradient>
+<linearGradient id="ink" x2=".95" y2=".3"><stop stop-color="#101018"/><stop offset=".56" stop-color="#191521"/><stop offset="1" stop-color="#28203b"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#bc7aa3" stop-opacity=".33"/><stop offset="1" stop-color="#a478ad" stop-opacity="0"/></radialGradient>
+<clipPath id="panel"><rect x="1" y="1" width="1198" height="324" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+<rect width="1200" height="326" fill="url(#ink)"/>
+<ellipse cx="900" cy="174" rx="320" ry="308" fill="url(#glow)"/>
+<g fill="none" stroke="#c6a8de" stroke-opacity=".25">
+<circle cx="943" cy="160" r="147"/>
+<circle cx="943" cy="160" r="185" stroke-dasharray="2 10"/>
+<circle cx="943" cy="160" r="200"/>
+<path d="M402 355 Q750 298 899 78 T1260 -12M445 344 Q791 275 939 240 T1200 65" />
+</g>
+<g fill="#ffe7f1">
+<circle cx="1096" cy="185" r="1" opacity=".6"/>
+<circle cx="1091" cy="249" r="1" opacity=".6"/>
+<circle cx="821" cy="194" r="1" opacity=".5"/>
+<circle cx="703" cy="63" r="1" opacity=".7"/>
+
+
+
+
+
+
+<circle cx="648" cy="188" r="1" opacity=".2"/>
+
+
+<circle cx="1024" cy="120" r="1" opacity=".8"/>
+<circle cx="1007" cy="33" r="1" opacity=".3"/>
+<circle cx="1094" cy="93" r="1" opacity=".5"/>
+
+<circle cx="524" cy="276" r="1.7" opacity=".7"/>
+<circle cx="654" cy="121" r="1" opacity=".7"/>
+<circle cx="982" cy="72" r="1" opacity=".5"/>
+<circle cx="650" cy="146" r="1" opacity=".6"/>
+<circle cx="1027" cy="185" r="1" opacity=".5"/>
+<circle cx="1103" cy="74" r="1" opacity=".4"/>
+
+<circle cx="1037" cy="158" r="1" opacity=".7"/>
+
+<circle cx="120" cy="42" r="1" opacity=".5"/>
+<circle cx="841" cy="269" r="1" opacity=".5"/>
+
+
+
+
+
+<circle cx="736" cy="123" r="1" opacity=".5"/>
+<circle cx="1092" cy="251" r="1" opacity=".2"/>
+
+
+
+<circle cx="74" cy="48" r="1" opacity=".2"/>
+
+<circle cx="660" cy="188" r="1" opacity=".6"/>
+<circle cx="1006" cy="234" r="1.7" opacity=".6"/>
+<circle cx="952" cy="254" r="1" opacity=".4"/>
+
+
+
+
+<circle cx="813" cy="146" r="1.7" opacity=".5"/>
+<circle cx="333" cy="279" r="1" opacity=".3"/>
+
+<circle cx="789" cy="243" r="1" opacity=".2"/>
+<circle cx="854" cy="148" r="1" opacity=".4"/>
+<circle cx="1001" cy="192" r="1" opacity=".7"/>
+<circle cx="1117" cy="52" r="1.7" opacity=".3"/>
+
+
+
+
+
+<circle cx="132" cy="40" r="1.7" opacity=".7"/>
+
+
+
+<circle cx="1112" cy="248" r="1" opacity=".4"/>
+
+<circle cx="783" cy="111" r="1.7" opacity=".8"/>
+<circle cx="1110" cy="194" r="1" opacity=".6"/>
+<circle cx="760" cy="223" r="1" opacity=".6"/>
+<circle cx="667" cy="105" r="1" opacity=".7"/>
+<circle cx="1094" cy="222" r="1" opacity=".2"/>
+
+<circle cx="777" cy="50" r="1.7" opacity=".4"/>
+
+<circle cx="765" cy="215" r="1" opacity=".5"/>
+
+<circle cx="758" cy="153" r="1" opacity=".3"/>
+<circle cx="112" cy="281" r="1" opacity=".8"/>
+
+
+
+<circle cx="1082" cy="95" r="1" opacity=".7"/></g>
+<g transform="translate(821 38)"><g transform="translate(122 122)">
+  <path d="M38 -87A95 95 0 1 0 88 35A82 82 0 0 1 38 -87Z" fill="url(#pearl)"/>
+  <path d="M-38 -80A89 89 0 0 0 -8 89" fill="none" stroke="#fff1ea" stroke-width="1.4"/>
+  <path d="M22 -53Q26 -16 58 -12Q26 -7 22 33Q18 -7 -14 -12Q18 -16 22 -53" fill="#ffe8ea"/>
+  <path d="M67 -69Q69 -52 84 -50Q69 -48 67 -31Q65 -48 50 -50Q65 -52 67 -69" fill="#e8afd0"/>
+  <circle cx="17" cy="-71" r="3" fill="#ffe8f5"/>
+  <path d="M-109 51C-131 103 9 46 68 -7C179 -106 87 -78 85 -78" fill="none" stroke="#deabce" stroke-width="1.6"/>
+  <circle cx="-86" cy="67" r="5" fill="#ffdfd7"/>
+</g></g>
+<path fill="#31243e" d="M449 326 Q652 242 759 278 T944 288 Q1081 243 1200 196 V326Z"/>
+<path fill="#201b2c" d="M560 326 Q735 256 844 301 C1013 329 1028 221 1200 239 V326Z"/>
+<path fill="#13131e" d="M600 326 Q829 284 913 308 T1200 272 V326Z"/>
+<path stroke="#e8afc8" opacity=".57" fill="none" d="M0 303 Q352 321 602 302 T1036 322"/>
+<g fill="#f1c6d6">
+<path d="M748 62q2 13 13 15q-11 2-13 15q-2-13-13-15q11-2 13-15M1116 185q2 9 9 11q-7 2-9 11q-2-9-9-11q7-2 9-11"/>
+<circle cx="796" cy="160" r="4"/><circle cx="942" cy="13" r="3"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="79" y="73" font-size="17" fill="#edb9cf" letter-spacing="5">MOXXYS_   /   SIRUS</text>
+<text x="73" y="201" font-family="Georgia,serif" font-size="126" fill="#fff2f0" letter-spacing="-4">Luna</text>
+<text x="79" y="256" font-size="25" fill="#ddd3e6" letter-spacing="1">Аддоны для World of Warcraft</text>
+</g>
+</g>
+<rect x="1" y="1" width="1198" height="324" rx="26" fill="none" stroke="#a485af" stroke-opacity=".44" stroke-width="2"/>
+</svg>
