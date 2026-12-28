@@ -14,6 +14,8 @@
 
 **[LunaMap](https://github.com/m0xxys/LunaUI-Releases#lunamap)** объединяет карту мира, журнал заданий и миникарту Sirus. Это самостоятельный модуль. Первую альфа-версию готовлю к проверке в игре.
 
+**[LunaChat](https://github.com/m0xxys/LunaUI-Releases#lunachat)** расширяет штатный чат Sirus. Готовлю к проверке историю ввода, личные диалоги, поиск и фильтры. Модуль работает самостоятельно.
+
 ### Помочь с тестированием
 
 [Сообщить об ошибке](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=bug.yml) · [Предложить функцию](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=feature.yml) · [Проблема с дизайном](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=design.yml)
