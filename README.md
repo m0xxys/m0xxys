@@ -10,6 +10,10 @@
 
 **[Скачать LunaBags](https://github.com/m0xxys/LunaUI-Releases#скачать-lunabags)**  ·  [Установка и обновление](https://github.com/m0xxys/LunaUI-Releases#установка-и-обновление)  ·  [Все выпуски](https://github.com/m0xxys/LunaUI-Releases/releases)
 
+### В разработке
+
+**[LunaMap](https://github.com/m0xxys/LunaUI-Releases#lunamap)** объединяет карту мира, журнал заданий и миникарту Sirus. Это самостоятельный модуль. Первую альфа-версию готовлю к проверке в игре.
+
 ### Помочь с тестированием
 
 [Сообщить об ошибке](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=bug.yml) · [Предложить функцию](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=feature.yml) · [Проблема с дизайном](https://github.com/m0xxys/LunaUI-Releases/issues/new?template=design.yml)
